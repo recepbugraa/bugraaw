@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş Yap | Modern Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="login-page-body">
+
+    <!-- KAR TANELERİ VE MOUSE İZİ CANVAS'I -->
+    <canvas id="snowCanvas"></canvas>
+
+    <!-- TAM ORTADA DURAN LOGIN KARTI -->
+    <div class="login-wrapper">
+        <div class="login-card" id="loginCard">
+            <div class="logo">
+                <span class="badge">Sistem Girişi</span>
+                <h2>Hoş Geldiniz</h2>
+                <p>Lütfen devam etmek için bilgilerinizi girin.</p>
+            </div>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Kullanıcı Adı</label>
+                    <input type="text" id="username" placeholder="Kullanıcı adınız" required autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" id="loginBtn">Giriş Yap</button>
+
+                <div class="error-msg" id="errorMessage"></div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
